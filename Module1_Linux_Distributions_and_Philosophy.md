@@ -1,0 +1,1 @@
+https://github.com/CEP-Comwell/Linux-Sysadmin-Training/blob/main/Module1_Linux_Distributions_and_Philosophy.md
